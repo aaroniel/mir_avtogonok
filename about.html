@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О Формуле-1</title>
+    <link rel="icon" href="assets/icon.png" sizes="any">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">
+        <img src="assets/icon.png" alt="" width="48">
+        <a href="index.html">МИР АВТОГОНОК</a>
+    </div>
+    <div class="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <nav class="nav">
+        <a href="about.html"><strong>О Формуле-1</strong></a>
+        <a href="teams.html">Команды</a>
+        <a href="calendar.html">Календарь</a>
+        <a href="#contacts">Контакты</a>
+        <a href="login.html" class="user-icon">
+            <img src="assets/user2.png" width="32">
+        </a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" style="padding: 80px 20px;">
+    <div class="hero-content">
+        <div class="hero-text">
+            <h1>О Формуле-1</h1>
+            <h2>Мир скорости, технологий и стратегии</h2>
+            <p>
+                Формула-1 — это высшая категория автоспорта, где каждый элемент,
+                от аэродинамики болида до мастерства пилота, определяет результат.
+            </p>
+        </div>
+        <img class="hero-img" src="assets/about/alo.jpg" alt="F1">
+    </div>
+</section>
+
+<!-- СЕКЦИЯ 1: Как проходит сезон -->
+<section class="cards">
+    <div class="card">
+        <img src="assets/weekend.jpg" alt="">
+        <h3>Гоночный уик-энд</h3>
+        <p>
+            Каждый этап состоит из тренировок, квалификации и главной гонки,
+            где пилоты борются за позиции и очки.
+        </p>
+    </div>
+
+    <div class="card">
+        <img src="assets/grid2.jpg" alt="">
+        <h3>Квалификация</h3>
+        <p>
+            Три сегмента (Q1–Q3), которые определяют стартовую решётку.
+            Быстрые выбывают — лучшие остаются.
+        </p>
+    </div>
+
+    <div class="card">
+        <img src="assets/pitstop.jpg" alt="">
+        <h3>Стратегия</h3>
+        <p>
+            Выбор шин, пит-стопы, темп — стратегия решает судьбы гонок
+            не меньше, чем скорость пилота.
+        </p>
+    </div>
+</section>
+
+<!-- СЕКЦИЯ 2: Команды -->
+<section class="hero" style="padding: 80px 20px; background:#fff;">
+    <div class="hero-content" >
+        <div class="hero-text">
+            <h2>Команды Формулы-1</h2>
+            <p>
+                В чемпионате участвуют 10 команд, каждая из которых разрабатывает свой уникальный болид.
+                В составе — два пилота, инженеры, стратеги и сотни специалистов.
+            </p>
+            <p class="participants">
+                Среди легенд: Ferrari, Mercedes, McLaren, Williams, Red Bull.  
+                Среди новых сил: Haas, Aston Martin, Stake F1 и др.
+            </p>
+        </div>
+        <img class="hero-img" src="assets/about/teams.jpeg" alt="">
+    </div>
+</section>
+
+<!-- СЕКЦИЯ 3: Очки и чемпионат -->
+<section class="hero" style="padding: 80px 20px;">
+    <div class="hero-content">
+        <div class="hero-text">
+            <h2>Система начисления очков</h2>
+            <p>
+                Победители получают очки по стандартной системе:
+            </p>
+            <p style="margin-top:10px;">
+                <strong>25 — 18 — 15 — 12 — 10 — 8 — 6 — 4 — 2 — 1</strong>
+            </p>
+            <p style="margin-top:10px;">
+                Дополнительное очко — за лучший круг (если пилот финишировал в топ-10).
+            </p>
+        </div>
+        <img class="hero-img" src="assets/about/hero Background Removed.png" alt="">
+    </div>
+</section>
+
+<!-- СЕКЦИЯ 4: Что делает Ф1 уникальной -->
+<section class="cards">
+    <div class="card">
+        <img src="assets/about/speed.jpg">
+        <h3>Скорость</h3>
+        <p>Болиды разгоняются до 350 км/ч и выше.</p>
+    </div>
+    <div class="card">
+        <img src="assets/about/tech.jpeg">
+        <h3>Технологии</h3>
+        <p>Композитные материалы, гибридные моторы, аэродинамика.</p>
+    </div>
+    <div class="card">
+        <img src="assets/about/tracks.jpg">
+        <h3>Трассы</h3>
+        <p>Городские улицы, пустыни, классические автодромы.</p>
+    </div>
+</section>
+
+<footer class="footer" id="contacts">
+    <h3>Контакты</h3>
+    <p>Разработчик: Семенов Тэ</p>
+
+    <div class="contact-info">
+        <p>E-mail: <a href="mailto:contact@autosport.com">contact@autosport.com</a></p>
+        <p>Телефон: <a href="tel:+79999999999"></a>+7 (988) 699 - 71 - 17</p>
+    </div>
+
+    <p class="copy">© 2025 – Мир автогонок</p>
+</footer>
+
+<script>
+    document.querySelector('.burger').onclick = function() {
+        document.querySelector('.nav').classList.toggle('active');
+        this.classList.toggle('open');
+};
+</script>
+
+</body>
+</html>

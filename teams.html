@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Команды Формулы-1</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/icon.png" sizes="any">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <img src="assets/icon.png" alt="" width="48">
+        <a href="index.html">МИР АВТОГОНОК</a>
+    </div>
+    <div class="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <nav class="nav">
+        <a href="about.html">О Формуле-1</a>
+        <a href="teams.html"><strong>Команды</strong></a>
+        <a href="calendar.html">Календарь</a>
+        <a href="#contacts">Контакты</a>
+        <a href="login.html" class="user-icon">
+            <img src="assets/user2.png" alt="" width="32">
+        </a>
+    </nav>
+</header>
+
+<section class="teams-container">
+    <h1 class="teams-title">Команды Формулы-1</h1>
+
+    <!-- Ferrari -->
+    <div class="team-card">
+        <img class="team-car" src="assets/teams/ferrari/ferrari-car.png" alt="Ferrari car">
+        <div class="team-info">
+            <h2 class="team-name ferrari">Ferrari</h2>
+            <p class="team-desc">
+                Ferrari — самая легендарная команда Формулы-1, участвующая в чемпионате
+                с 1950 года. Культовый стиль, мощные двигатели и одна из самых преданных фан-баз.
+            </p>
+            <div class="drivers">
+                <div class="driver">
+                    <img src="assets/teams/ferrari/leclerc.png" alt="">
+                    <p>Шарль Леклер</p>
+                </div>
+                <div class="driver">
+                    <img src="assets/teams/ferrari/hamilton.png" alt="">
+                    <p>Льюис Хамильтон</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- McLaren -->
+    <div class="team-card">
+        <img class="team-car" src="assets/teams/mclaren/mclaren-car.png" alt="McLaren car">
+        <div class="team-info">
+            <h2 class="team-name mclaren">McLaren</h2>
+            <p class="team-desc">
+                Британская команда, известная своими инновациями и стремлением к прогрессу.
+                McLaren — это сочетание стиля, скорости и технологичности.
+            </p>
+            <div class="drivers">
+                <div class="driver">
+                    <img src="assets/teams/mclaren/lando.png" alt="">
+                    <p>Ландо Норрис</p>
+                </div>
+                <div class="driver">
+                    <img src="assets/teams/mclaren/oscar.png" alt="">
+                    <p>Оскар Пиастри</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Red Bull -->
+    <div class="team-card">
+        <img class="team-car" src="assets/teams/redbull/redbull-car.png" alt="RedBull car">
+        <div class="team-info">
+            <h2 class="team-name redbull">Red Bull Racing</h2>
+            <p class="team-desc">
+                Одна из доминирующих сил современной Формулы-1. Red Bull объединяет выдающуюся
+                аэродинамику, смелые решения и пилотов мирового уровня.
+            </p>
+            <div class="drivers">
+                <div class="driver">
+                    <img src="assets/teams/redbull/verstappen.png" alt="">
+                    <p>Макс Ферстаппен</p>
+                </div>
+                <div class="driver">
+                    <img src="assets/teams/redbull/tsunoda.png" alt="">
+                    <p>Юки Тсунода</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mercedes -->
+    <div class="team-card">
+        <img class="team-car" src="assets/teams/mercedes/mercedes-car.png" alt="Mercedes car">
+        <div class="team-info">
+            <h2 class="team-name mercedes">Mercedes</h2>
+            <p class="team-desc">
+                Mercedes — восьмикратные чемпионы среди конструкторов. Команда славится
+                инженерией, стабильностью и невероятной скоростью на длинных дистанциях.
+            </p>
+            <div class="drivers">
+                <div class="driver">
+                    <img src="assets/teams/mercedes/antonelli.png" alt="">
+                    <p>Кими Антонелли</p>
+                </div>
+                <div class="driver">
+                    <img src="assets/teams/mercedes/russel.png" alt="">
+                    <p>Джордж Расселл</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- КОНТАКТЫ -->
+    <footer class="footer" id="contacts">
+        <h3>Контакты</h3>
+        <p>Разработчик: Семенов Тэ</p>
+
+        <div class="contact-info">
+            <p>E-mail: <a href="mailto:contact@autosport.com">contact@autosport.com</a></p>
+            <p>Телефон: <a href="tel:+79999999999"></a>+7 (988) 699 - 71 - 17</p>
+        </div>
+
+        <p class="copy">© 2025 – Мир автогонок</p>
+    </footer>
+
+<script>
+    document.querySelector('.burger').onclick = function() {
+        document.querySelector('.nav').classList.toggle('active');
+        this.classList.toggle('open');
+};
+</script>
+
+</body>
+</html>

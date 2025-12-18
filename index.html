@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир автогонок</title>
+    <link rel="icon" href="assets/main/icon.png" sizes="any">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="logo">
+            <img src="assets/main/icon.png" alt="" width="48">
+            МИР АВТОГОНОК
+        </div>
+        <div class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav class="nav">
+            <a href="about.html">О Формуле-1</a>
+            <a href="teams.html">Команды</a>
+            <a href="calendar.html">Календарь</a>
+            <a href="#contacts">Контакты</a>
+            <a href="login.html" class="user-icon">
+                <img src="assets/main/user2.png" alt="user" width="32">
+            </a>
+        </nav>
+    </header>
+
+    <section class="video-section">
+        <video autoplay muted width="100%">
+            <source src="assets/main/bolide.mp4" type="video/mp4">
+        </video>
+        <!-- <img src="assets/img1.jpeg" alt="" width="100%"> -->
+    </section>
+
+    <!-- ГЛАВНЫЙ БЛОК -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Формула 1</h1>
+                <h2>Вершина автоспорта</h2>
+                <p>
+                    Бешеные скорости, новейшие технологии, легендарные пилоты.  
+                    Всё это в одном чемпионате.
+                </p>
+                <button>
+                    <a href="about.html">Узнать больше</a>
+                </button>
+            </div>
+            <picture>
+                <source media="(max-width: 850px)" srcset="assets/image.png">
+                <img class="hero-img" src="assets/main/hero.png" alt="">
+            </picture>
+            <!---<img class="hero-img" src="assets/main/hero.png" alt="">--->
+        </div>
+    </section>
+
+    <section class="cards">
+        <div class="card">
+            <img src="assets/main/driver.jpeg" alt="pilots">
+            <h3>Пилоты</h3>
+            <p>
+                Краткие сведения<br>
+                о самых быстрых гонщиках<br>
+                современности.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="assets/main/team.jpg" alt="teams">
+            <h3>Команды</h3>
+            <p>
+                Информация<br>
+                о ведущих командах чемпионата<br>
+                мира Формулы-1.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="assets/main/track1.jpg" alt="tracks">
+            <h3>Календарь</h3>
+            <p>
+                Вся необходимая<br>
+                информация о проходящих<br>
+                гонках в одном месте.
+            </p>
+        </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <footer class="footer" id="contacts">
+    <div class="contacts-content">
+        <h3>Контакты</h3>
+        <p>Разработчик: Семенов Тэ</p>
+
+        <div class="contact-info">
+            <p>E-mail: <a href="mailto:contact@autosport.com">contact@autosport.com</a></p>
+            <p>Телефон: <a href="tel:+79999999999"></a>+7 (988) 699 - 71 - 17</p>
+        </div>
+        <p class="copy">© 2025 – Мир автогонок</p>
+    </div>
+</footer>
+
+<script>
+    document.querySelector('.burger').onclick = function() {
+        document.querySelector('.nav').classList.toggle('active');
+        this.classList.toggle('open');
+};
+</script>
+
+</body>
+</html>

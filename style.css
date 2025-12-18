@@ -1,0 +1,764 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background: #fff;
+    color: #111;
+    line-height: 1.5;
+
+    padding-top: 85px;
+}
+
+/* ---------- ШАПКА ---------- */
+
+.header {
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to bottom,#640A0A, #520505);
+    color: #fff;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    margin-right: 20px;
+}
+
+.logo a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav a {
+    margin-left: 30px;
+    color: #ccc;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+    color: #fff;
+}
+
+.user-icon img {
+    vertical-align: middle;
+    margin-left: 25px;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+}
+
+.user-icon img:hover {
+    transform: scale(1.1);
+}
+
+/* ---------- ГЛАВНЫЙ БЛОК ---------- */
+
+.video-section {
+    padding: 0;
+    margin: 0;
+}
+
+.hero {
+    text-align: center;
+    padding: 0px 20px;
+    background: linear-gradient(to bottom, #e1e1e1, #ffffff);
+}
+
+section video {
+    display: block;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-img {
+    width: 90%;
+    border-radius: 12px;
+}
+
+.hero h1 {
+    font-size: 56px;
+    font-weight: 700;
+    color: #c30000;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 20px auto 0;
+    font-size: 18px;
+}
+
+.hero button {
+    padding: 14px 32px;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    background: #c30000;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.25s ease;
+    margin-top: 30px;
+}
+
+.hero button a {
+    text-decoration: none;
+    color: #fff;
+    display: block;
+}
+
+.hero button:hover {
+    background: #9e0000;
+    transform: scale(1.05);
+}
+
+
+/* ---------- Секции команд, пилотов и трасс --------*/
+
+.cards {
+    width: 100%;
+    padding: 80px 40px;
+
+    display: flex;
+    justify-content: space-evenly;
+    gap: 40px;
+    background: #d9d9d9;
+    box-sizing: border-box;
+}
+
+.card {
+    width: 360px;
+    background: #ffffff;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    text-align: center;
+
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 18px rgba(0,0,0,0.25);
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #c30000;
+    margin-top: 20px;
+}
+
+.card p {
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px 20px 30px;
+    line-height: 1.4;
+}
+
+/* ---------- КОНТАКТЫ ---------- */
+
+.footer {
+    background: #151515;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    margin: 5px 0;
+}
+
+.contact-info a {
+    color: #ff5656;
+}
+
+.copy {
+    margin-top: 20px;
+    opacity: 0.8;
+    font-size: 14px;
+}
+
+/* ---------- СТРАНИЦА РЕГИСТРАЦИИ ---------- */
+
+.register-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 120px 20px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: linear-gradient(to bottom, #e1e1e1, #ffffff);
+}
+
+.register-box {
+    width: 380px;
+    background: #fff;
+    padding: 35px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 14px rgba(0,0,0,0.15);
+    text-align: left;
+}
+
+.register-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #c30000;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.register-box label {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 12px 0 5px;
+    display: block;
+}
+
+.register-box input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.register-box input:focus {
+    border-color: #c30000;
+}
+
+.register-box button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    background: #c30000;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.register-box button:hover {
+    background: #9e0000;
+}
+
+.register-note {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.register-note a {
+    color: #c30000;
+    text-decoration: none;
+}
+
+/* ======= СТРАНИЦА КОМАНД ======= */
+
+.teams-container {
+    width: 100%;
+    padding: 60px 40px 60px;
+    background: #f1f1f1;
+}
+
+.teams-title {
+    text-align: center;
+    font-size: 42px;
+    color: #c30000;
+    margin-bottom: 50px;
+}
+
+.team-card {
+    width: 100%;
+    max-width: 1100px;
+    background: #fff;
+    margin: 0 auto 60px;
+    display: flex;
+    gap: 30px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.15);
+}
+
+.team-car {
+    width: 45%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.team-info {
+    flex: 1;
+}
+
+.team-name {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.team-desc {
+    font-size: 16px;
+    line-height: 1.55;
+    margin-bottom: 25px;
+}
+
+/* Цвета команд */
+.ferrari { color: #c30000; }
+.mclaren { color: #ff7c0a; }
+.redbull { color: #1a2aff; }
+.mercedes { color: #00d5c1; }
+
+.drivers {
+    display: flex;
+    gap: 30px;
+}
+
+.driver {
+    text-align: center;
+}
+
+.driver img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    object-fit: cover;
+    object-position: center top;
+}
+
+.driver p {
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+/* ======= КАЛЕНДАРЬ ГОНК ======= */
+
+.calendar-container {
+    width: 100%;
+    padding: 60px 40px 60px;
+    background: #f1f1f1;
+}
+
+.calendar-title {
+    text-align: center;
+    font-size: 42px;
+    color: #c30000;
+    margin-bottom: 50px;
+}
+
+.races-list {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.race-card {
+    background: #fff;
+    display: flex;
+    gap: 30px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 14px rgba(0,0,0,0.15);
+    align-items: center;
+}
+
+.race-img {
+    width: 40%;
+    height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.race-info h2 {
+    font-size: 28px;
+    color: #c30000;
+}
+
+.race-date {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+.race-location {
+    font-size: 15px;
+    opacity: 0.8;
+}
+
+.ticket-btn {
+    margin-top: 20px;
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: 700;
+    background: #c30000;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.ticket-btn:hover {
+    background: #9e0000;
+    transform: scale(1.05);
+}
+
+/* ===== КОРЗИНА ===== */
+
+.cart-button {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #c30000;
+    border: none;
+    padding: 12px 14px;
+    border-radius: 50px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    z-index: 2000;
+}
+
+.cart-button img {
+    display: block;
+}
+
+.cart-count {
+    background: #fff;
+    color: #c30000;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.cart-section {
+    max-width: 900px;
+    margin: 120px auto 60px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 14px rgba(0,0,0,0.15);
+    display: none;
+}
+
+.cart-title {
+    font-size: 32px;
+    color: #c30000;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.cart-actions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.cart-action-btn {
+    padding: 12px 22px;
+    background: #c30000;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.cart-action-btn:hover {
+    background: #9e0000;
+}
+
+/* ===== БЛОК ВЫБОРА КОЛИЧЕСТВА БИЛЕТОВ ===== */
+
+.ticket-counter {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    background: #c0c0c0b3;
+    padding: 10px 18px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.12);
+
+    width: fit-content;
+    transition: 0.25s ease;
+}
+
+.ticket-counter button {
+    width: 36px;
+    height: 36px;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 0;
+
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+
+    background: #c30000;
+    color: #fff;
+    transition: 0.25s ease;
+}
+
+.ticket-counter button:hover {
+    background: #9e0000;
+    transform: scale(1.1);
+}
+
+.ticket-counter .count {
+    font-size: 20px;
+    font-weight: 700;
+    min-width: 24px;
+    text-align: center;
+}
+
+
+/* Адаптивный дизайн */
+
+/* ===== БУРГЕР ===== */
+.burger {
+    width: 32px;
+    height: 22px;
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.burger span {
+    width: 100%;
+    height: 4px;
+    background: white;
+    border-radius: 3px;
+    transition: 0.25s;
+}
+
+/* Анимация */
+.burger.open span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+.burger.open span:nth-child(2) {
+    opacity: 0;
+}
+.burger.open span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+/* Выпадающее меню */
+.nav.active {
+    display: flex !important;
+    position: absolute;
+    top: 85px;
+    right: 0;
+    width: 100%;
+    flex-direction: column;
+    background: #520505;
+    text-align: center;
+    padding: 20px 0;
+    gap: 20px;
+}
+
+/* ===== АДАПТИВ ===== */
+@media (max-width: 850px) {
+    .nav {
+        display: none;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-img {
+        width: 80%;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .team-card,
+    .race-card {
+        flex-direction: column;
+    }
+
+    .team-car,
+    .race-img {
+        width: 100%;
+    }
+
+    .drivers {
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+        flex: 0 0 45%;
+    }
+
+    .driver {
+                 /* две карточки в ряд */
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 850px) {
+    .video-section {
+        display: none;
+    }
+    
+    
+
+    .hero {
+        padding-top: 60px;
+        padding-bottom: 40px;
+    }
+
+    .hero-content {
+        flex-direction: column-reverse;
+    }
+
+    .hero-img {
+        src: url("assets/image.png");
+    }
+
+        /* Уменьшение размеров текста */
+    
+        /* Уменьшение карточек и изображений */
+    .hero-img {
+        width: 75%;
+    }
+        .card {
+        width: 260px;
+    }
+    .card h3 {
+        font-size: 22px;
+    }
+    .card p {
+        font-size: 14px;
+    }
+
+    .participants {
+        display: none;
+    }
+}
+
+@media (max-width: 850px) {
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .hero button {
+        padding: 10px 22px;
+        font-size: 15px;
+        font-weight: 600;
+        border: none;
+        border-radius: 8px;
+        background: #c30000;
+        color: #fff;
+        cursor: pointer;
+        transition: 0.25s ease;
+        margin-top: 30px;
+    }
+    
+    .cards {
+        display: flex;
+        flex-direction: row;
+        overflow-x: auto;        /* Горизонтальная прокрутка */
+        scroll-snap-type: x mandatory;  /* Привязка к карточкам */
+        gap: 20px;
+        padding: 60px 40px 40px 40px;
+
+        -webkit-overflow-scrolling: touch; /* мягкий скролл на iOS */
+        scroll-snap-stop: always;
+    }
+
+    .card {
+        scroll-snap-align: auto; /* фиксируем карточки */
+        flex: 0 0 75%;            /* каждая карточка занимает примерно 75% ширины */
+        
+    }
+}

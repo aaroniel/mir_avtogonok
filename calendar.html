@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Календарь Формулы-1</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/icon.png" sizes="any">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<!-- ШАПКА -->
+<header class="header">
+    <div class="logo">
+        <img src="assets/icon.png" width="48">
+        <a href="index.html">МИР АВТОГОНОК</a>
+    </div>
+    <div class="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <nav class="nav">
+        <a href="about.html">О Формуле-1</a>
+        <a href="teams.html">Команды</a>
+        <a href="calendar.html" style="font-weight: 600;">Календарь</a>
+        <a href="#contacts">Контакты</a>
+        <a href="login.html" class="user-icon">
+            <img src="assets/user2.png" width="32">
+        </a>
+    </nav>
+</header>
+
+<section class="calendar-container">
+    <h1 class="calendar-title">Календарь гонок Формулы-1</h1>
+
+    <div class="races-list">
+
+        <!-- Mexico -->
+        <div class="race-card">
+            <img src="assets/events/mexico.jpg" class="race-img">
+            <div class="race-info">
+                <h2>Гран-при Мексики</h2>
+                <p class="race-date">24 - 26 октября 2025</p>
+                <p class="race-location">Мехико, Мексика</p>
+                <button class="ticket-btn" data-name="Гран-при Мексики">Купить билет</button>
+            </div>
+        </div>
+
+        <!-- Brazilian -->
+        <div class="race-card">
+            <img src="assets/events/brazilian.jpg" class="race-img">
+            <div class="race-info">
+                <h2>Гран-при Бразилии</h2>
+                <p class="race-date">7 - 9 ноября 2025</p>
+                <p class="race-location">Сан - Пауло, Бразилия</p>
+                <button class="ticket-btn" data-name="Гран-при Бразилии">Купить билет</button>
+            </div>
+        </div>
+
+        <!-- Las-Vegas -->
+        <div class="race-card">
+            <img src="assets/events/las-vegas.jpg" class="race-img">
+            <div class="race-info">
+                <h2>Гран-при Лас-Вегас</h2>
+                <p class="race-date">21 – 23 ноября 2025</p>
+                <p class="race-location">Лас-Вегас, США</p>
+                <button class="ticket-btn" data-name="Гран-при Лас-Вегас">Купить билет</button>
+            </div>
+        </div>
+
+        <!-- Qatar -->
+        <div class="race-card">
+            <img src="assets/events/qatar.jpg" class="race-img">
+            <div class="race-info">
+                <h2>Гран-при Катар</h2>
+                <p class="race-date">28 - 30 ноября 2025</p>
+                <p class="race-location">Доха, Катар</p>
+                <button class="ticket-btn" data-name="Гран-при Катар">Купить билет</button>
+            </div>
+        </div>
+
+        <!-- Abu-Dhabi -->
+        <div class="race-card">
+            <img src="assets/events/abu-dhabi.jpg" class="race-img">
+            <div class="race-info">
+                <h2>Гран-при Абу-Даби</h2>
+                <p class="race-date">5 – 7 декабря 2025</p>
+                <p class="race-location">Абу-Даби, ОАЭ</p>
+                <button class="ticket-btn" data-name="Гран-при Абу-Даби">Купить билет</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- КНОПКА КОРЗИНЫ -->
+<button class="cart-button" id="cartButton">
+    <img src="assets/cart.png" width="36">
+    <span class="cart-count" id="cartCount">0</span>
+</button>
+
+<!-- СЕКЦИЯ КОРЗИНЫ -->
+<section class="cart-section" id="cartSection">
+    <h2 class="cart-title">Корзина</h2>
+    <div id="cartItems"></div>
+    <div class="cart-actions">
+        <button id="clearCart" class="cart-action-btn">Очистить корзину</button>
+        <button id="checkout" class="cart-action-btn" style="background: #0a851a;">Оформить покупку</button>
+    </div>
+</section>
+
+
+<!-- КОНТАКТЫ -->
+    <footer class="footer" id="contacts">
+        <h3>Контакты</h3>
+        <p>Разработчик: Семенов Тэ</p>
+
+        <div class="contact-info">
+            <p>E-mail: <a href="mailto:contact@autosport.com">contact@autosport.com</a></p>
+            <p>Телефон: <a href="tel:+79999999999"></a>+7 (988) 699 - 71 - 17</p>
+        </div>
+
+        <p class="copy">© 2025 – Мир автогонок</p>
+    </footer>
+
+<script>
+    document.querySelector('.burger').onclick = function() {
+        document.querySelector('.nav').classList.toggle('active');
+        this.classList.toggle('open');
+};
+</script>
+
+</body>
+</html>
